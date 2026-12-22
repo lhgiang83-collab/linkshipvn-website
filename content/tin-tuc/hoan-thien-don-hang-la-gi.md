@@ -2,7 +2,7 @@
 title: Hoàn thiện đơn hàng là gì và vì sao shop online nên thuê ngoài?
 date: '2026-12-22'
 category: Dịch vụ hoàn thiện đơn hàng
-image: /assets/img/dong-goi.jpg
+image: /assets/img/kho-lay-hang.jpg
 description: Hoàn thiện đơn hàng là gì? 5 bước từ nhập hàng đến giao hàng, khi nào shop online nên thuê ngoài và 4 câu cần hỏi khi chọn đơn vị.
 lead: Mỗi đơn hàng online đi qua 5 bước trước khi tới tay người mua. Khi số đơn tăng, những bước này ăn hết thời gian của chủ shop.
 ---
@@ -25,6 +25,9 @@ Với vài chục đơn mỗi ngày, chủ shop vẫn tự làm được. Nhưng
 - Hàng hoàn về không ai kiểm, không biết còn bán lại được không.
 
 Theo một nghiên cứu của DHL, 53% doanh nghiệp coi hoàn trả hàng là một trong những thách thức lớn nhất trong chuỗi cung ứng. Với shop nhỏ, một đơn hoàn thường mất cả tiền cước hai chiều lẫn cơ hội bán hàng.
+
+
+<figure class="art-fig"><img src="assets/img/khu-dong-goi-dan-nhan.jpg" alt="Khu vực đóng gói và dán nhãn Linkship" loading="lazy" width="1600" height="900"><figcaption>Đóng gói, cân và in nhãn vận đơn tại khu vực đóng gói (ảnh minh họa).</figcaption></figure>
 
 ### Thuê ngoài được gì?
 

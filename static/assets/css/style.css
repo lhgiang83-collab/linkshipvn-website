@@ -163,3 +163,4 @@ details p{margin:12px 0 0;color:var(--muted)}
 .article p{line-height:1.7}
 .src{font-size:14px;line-height:1.7;padding-left:20px}
 .note{margin-top:20px;font-size:13px;color:#64748B;font-style:italic}
+.art-fig{margin:24px 0}.art-fig img{width:100%;height:auto;border-radius:14px;display:block}.art-fig figcaption{font-size:13px;color:#64748B;margin-top:8px;font-style:italic}

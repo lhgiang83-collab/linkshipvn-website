@@ -2,7 +2,7 @@
 title: 5 xu thế hoàn thiện đơn hàng shop online cần biết năm 2027
 date: '2026-12-22'
 category: Dịch vụ hoàn thiện đơn hàng
-image: /assets/img/xe-trung-chuyen.jpg
+image: /assets/img/kho-trung-chuyen-phan-loai.jpg
 description: '5 xu thế hoàn thiện đơn hàng năm 2027: kho gần khách, giao trong ngày, đa hãng vận chuyển, bán đa kênh và minh bạch.'
 lead: Thương mại điện tử Việt Nam tiếp tục tăng hai con số, nhưng cuộc cạnh tranh đã chuyển từ giá bán sang tốc độ và trải nghiệm giao hàng.
 ---
@@ -12,6 +12,9 @@ Theo báo cáo e-Conomy SEA 2026 của Google, Temasek và Bain & Company, giá 
 ### 1. Kho đi về gần khách
 
 Thay vì một kho lớn ngoại thành, hàng được chia nhỏ về các kho mini và điểm gửi trong nội thành. Khoảng cách ngắn giúp giao trong ngày với chi phí thấp hơn.
+
+
+<figure class="art-fig"><img src="assets/img/kho-lay-hang.jpg" alt="Nhân viên quét mã lấy hàng trong kho" loading="lazy" width="1600" height="900"><figcaption>Kho nhỏ gần khách: hàng được xếp theo vị trí, quét mã khi lấy để giao nhanh và đúng (ảnh minh họa).</figcaption></figure>
 
 ### 2. Giao trong ngày trở thành tiêu chuẩn ở thành phố lớn
 

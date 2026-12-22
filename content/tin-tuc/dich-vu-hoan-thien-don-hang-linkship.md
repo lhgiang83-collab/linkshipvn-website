@@ -2,7 +2,7 @@
 title: 'Linkship: một điểm gửi, trọn quy trình từ đóng gói đến giao hàng'
 date: '2026-12-22'
 category: Dịch vụ hoàn thiện đơn hàng
-image: /assets/img/quay.jpg
+image: /assets/img/khu-dong-goi-dan-nhan.jpg
 description: 'Dịch vụ hoàn thiện đơn hàng của Linkship: gửi đa hãng, đóng gói hộ, xử lý hàng hoàn, gom hàng, app quản lý đơn và kho tại điểm.'
 lead: 'Linkship giúp shop online hoàn thiện đơn hàng ngay gần nhà: gửi mọi hãng tại một điểm, đóng gói hộ, xử lý hàng hoàn, và sắp tới là lưu kho, giao trong ngày.'
 ---
@@ -27,6 +27,9 @@ Chủ shop online thường mất nhiều giờ mỗi ngày cho những việc k
 | Kệ lưu hàng tại điểm               | Shop livestream gửi sẵn hàng, Linkship đóng gói và xuất đi khi có đơn | Quý 4/2027, thí điểm tại một số điểm |
 
 Từ năm 2028, Linkship mở rộng sang kho tại hub Hà Nội và TP.HCM (nhập hàng, lưu kho, đóng gói, giao hàng trọn gói), giao trong ngày nội thành và hỏa tốc Hà Nội – TP.HCM.
+
+
+<figure class="art-fig"><img src="assets/img/kho-trung-chuyen-phan-loai.jpg" alt="Kho trung chuyển và phân loại Linkship" loading="lazy" width="1600" height="900"><figcaption>Mô hình kho trung chuyển và phân loại Linkship dự kiến từ năm 2028 (ảnh minh họa).</figcaption></figure>
 
 ### Quy trình gửi hàng tại Linkship
 
