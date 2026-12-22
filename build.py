@@ -118,14 +118,14 @@ NEEDS = [
 ]
 ICOL = [('#0B5CAD', '#FFFFFF', 'rgba(11,92,173,.30)'), ('#EA6A0C', '#FFFFFF', 'rgba(234,106,12,.30)'), ('#FFC20E', '#1F2937', 'rgba(255,194,14,.40)'), ('#0B2E55', '#FFC20E', 'rgba(11,46,85,.30)')]
 needs = ''.join(f'<a class="card" href="{h}"><div class="bd"><span class="ico" style="background:{ICOL[k][0]};box-shadow:0 10px 24px {ICOL[k][2]}"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="{ICOL[k][1]}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{ic}"/></svg></span><h3>{t}</h3><p>{d}</p><span class="more">{c} →</span></div></a>' for k, (t, d, c, h, ic) in enumerate(NEEDS))
-SERV = [('dong-goi.jpg', 'Gửi hàng tại quầy', 'Cân, báo cước, đóng gói và tạo đơn ngay tại điểm.'),
-        ('diem-gui.jpg', 'Nhận hàng hộ', 'Hàng được giữ tại điểm, nhận bằng mã OTP khi bạn tiện.'),
-        ('quay.jpg', 'Trả hàng sàn TMĐT', 'Gửi hàng đổi trả cho shop hoặc sàn ngay gần nhà.'),
+SERV = [('gui-hang-tai-quay.jpg', 'Gửi hàng tại quầy', 'Cân, báo cước, đóng gói và tạo đơn ngay tại điểm.'),
+        ('nhan-hang-tai-diem.jpg', 'Nhận hàng hộ', 'Hàng được giữ tại điểm, nhận bằng mã OTP khi bạn tiện.'),
+        ('boc-xep-hang-hoan.jpg', 'Trả hàng sàn TMĐT', 'Gửi hàng đổi trả cho shop hoặc sàn ngay gần nhà.'),
         ('thu-gom.jpg', 'Thu gom cho shop', 'Lấy hàng tận shop, đối soát COD có báo cáo từng đơn.')]
 serv = ''.join(f'<div class="card"><img class="short" src="assets/img/{i}" alt="{t}" width="1200" height="900"><div class="bd"><h3>{t}</h3><p>{d}</p></div></div>' for i, t, d in SERV)
-GAL = [('dong-goi.jpg', 'Đóng gói tại quầy', 'Cân, dán nhãn và đóng gói ngay khi bạn gửi'),
-       ('thu-gom.jpg', 'Đội thu gom cho shop', 'Lấy hàng tận shop trong bán kính gần điểm'),
-       ('xe-trung-chuyen.jpg', 'Trung chuyển hằng ngày', 'Hàng từ các điểm được chuyển tới hãng vận chuyển')]
+GAL = [('can-va-cuoc.jpg', 'Đóng gói tại quầy', 'Cân, dán nhãn và đóng gói ngay khi bạn gửi'),
+       ('tra-cuu-van-don.jpg', 'Đội thu gom cho shop', 'Lấy hàng tận shop trong bán kính gần điểm'),
+       ('doi-xe.jpg', 'Trung chuyển hằng ngày', 'Hàng từ các điểm được chuyển tới hãng vận chuyển')]
 gal = ''.join(f'<figure class="card" style="margin:0"><img src="assets/img/{i}" alt="{t}" width="1200" height="900"><figcaption class="bd"><h3>{t}</h3><p>{d}</p></figcaption></figure>' for i, t, d in GAL)
 NEWS = [('diem-gui.jpg', 'Tháng 1/2027', 'Khai trương 20 điểm gửi Linkship đầu tiên tại Hà Nội', 'diem-gui.html'),
         ('doi-xe.jpg', 'Quý 1/2027', 'Mở rộng lên 50 điểm gửi, nhận và trả hàng trên toàn thành phố', 'diem-gui.html'),
@@ -145,12 +145,13 @@ def ncard(img, cat, meta, t, h, d=''):
     dd = f'<p>{d}</p>' if d else ''
     return f'<a class="card" href="{h}"><img class="short" src="assets/img/{img}" alt="" width="1200" height="900"><div class="bd"><span style="font-size:13px;color:#B45309;font-weight:700">{cat}{m}</span><h3>{t}</h3>{dd}</div></a>'
 guides = ''.join(ncard(GIMG[h], 'Cập nhật đơn giá' if h.startswith('cap') else 'Hướng dẫn', '', t, h, d) for h, t, d, ic in GUIDES)
-home_news = ''.join(ncard(p['img'], p['cat'], '', p['title'], p['slug'] + '.html', p['desc']) for p in POSTS[:4])
+_used = {'diem-gui.jpg', 'shipper.jpg', 'cua-hang-dai-ly.jpg'} | {g[0] for g in GAL} | {x[0] for x in SERV}
+home_news = ''.join(ncard(p['img'], p['cat'], '', p['title'], p['slug'] + '.html', p['desc']) for p in [q for q in POSTS if q['img'] not in _used][:4])
 index = f'''<section class="banner" aria-label="Khu vực quảng cáo"><div class="wrap">
 <div class="slider" aria-roledescription="carousel">
 <div class="slide s-blue on" aria-label="1 trên 3"><div class="txt"><span class="tag" style="background:#FFC20E;color:#1F2937">Khai trương</span><h2>Linkship khai trương 20 điểm gửi tại Hà Nội</h2><p>Từ tháng 1/2027, gửi hàng ngay tại quầy gần nhà, mở cửa cả cuối tuần.</p><a class="btn btn-orange" style="align-self:flex-start" href="diem-gui.html">Tìm điểm gần tôi</a></div><img src="assets/img/diem-gui.jpg" alt="Điểm gửi Linkship" width="1200" height="900"></div>
 <div class="slide s-orange" aria-label="2 trên 3"><div class="txt"><span class="tag" style="background:#FFC20E;color:#1F2937">Cho shop online</span><h2>Giá cước theo sản lượng cho shop</h2><p>Thu gom tận shop, đối soát COD có báo cáo từng đơn. Liên hệ để nhận báo giá.</p><a class="btn btn-white" style="align-self:flex-start;color:#C9580A" href="#cho-shop">Nhận báo giá</a></div><img src="assets/img/shipper.jpg" alt="Shipper Linkship thu gom hàng" width="1200" height="900"></div>
-<div class="slide s-yellow" aria-label="3 trên 3"><div class="txt"><span class="tag" style="background:#0B5CAD;color:#fff">Tuyển đại lý</span><h2>Biến cửa hàng của bạn thành điểm gửi hàng</h2><p>Hưởng hoa hồng từng đơn, Linkship lo biển hiệu, phần mềm và đào tạo.</p><a class="btn btn-blue" style="align-self:flex-start" href="dai-ly.html">Đăng ký làm đại lý</a></div><img src="assets/img/quay.jpg" alt="Quầy nhận hàng Linkship" width="1200" height="900"></div>
+<div class="slide s-yellow" aria-label="3 trên 3"><div class="txt"><span class="tag" style="background:#0B5CAD;color:#fff">Tuyển đại lý</span><h2>Biến cửa hàng của bạn thành điểm gửi hàng</h2><p>Hưởng hoa hồng từng đơn, Linkship lo biển hiệu, phần mềm và đào tạo.</p><a class="btn btn-blue" style="align-self:flex-start" href="dai-ly.html">Đăng ký làm đại lý</a></div><img src="assets/img/cua-hang-dai-ly.jpg" alt="Quầy nhận hàng Linkship" width="1200" height="900"></div>
 <div class="dots"><button type="button" aria-label="Banner 1"></button><button type="button" aria-label="Banner 2"></button><button type="button" aria-label="Banner 3"></button></div>
 <button class="next" type="button" aria-label="Banner tiếp theo">{ARROW}</button>
 </div></div></section>
