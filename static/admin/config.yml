@@ -1,0 +1,39 @@
+backend:
+  name: github
+  repo: lhgiang83-collab/linkshipvn-website
+  branch: main
+  base_url: https://api.netlify.com
+  commit_messages:
+    create: "Thêm bài: {{slug}}"
+    update: "Sửa bài: {{slug}}"
+    delete: "Xóa bài: {{slug}}"
+
+locale: vi
+publish_mode: editorial_workflow
+site_url: https://linkshipvn.com.vn
+logo_url: https://linkshipvn.com.vn/favicon.png
+
+media_folder: static/assets/img/uploads
+public_folder: /assets/img/uploads
+
+collections:
+  - name: tin-tuc
+    label: Tin tức
+    label_singular: Bài viết
+    folder: content/tin-tuc
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}} · {{category}} · {{date}}"
+    sortable_fields: [date, title, category]
+    fields:
+      - { label: "Tiêu đề", name: title, widget: string }
+      - { label: "Ngày đăng", name: date, widget: datetime, date_format: "DD/MM/YYYY", time_format: false, format: "YYYY-MM-DD" }
+      - label: "Chuyên mục"
+        name: category
+        widget: select
+        options: ["Dịch vụ hoàn thiện đơn hàng", "Thị trường và chính sách", "Tin Linkship"]
+        default: "Tin Linkship"
+      - { label: "Ảnh đại diện", name: image, widget: image, required: false, hint: "Ảnh ngang, tối thiểu 1200 px chiều rộng" }
+      - { label: "Mô tả ngắn (hiện ở thẻ bài và Google)", name: description, widget: text }
+      - { label: "Đoạn mở đầu", name: lead, widget: text }
+      - { label: "Nội dung", name: body, widget: markdown }
