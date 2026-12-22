@@ -2,7 +2,7 @@
 title: Chính sách thuế và hải quan mới năm 2027 người kinh doanh cần biết
 date: '2026-12-17'
 category: Thị trường và chính sách
-image: /assets/img/diem-gui.jpg
+image: /assets/img/thue-hai-quan-2027.jpg
 description: 'Tổng hợp thay đổi thuế và hải quan từ năm 2027: giảm thuế GTGT 2% hết hạn, giảm 30% thuế TNDN và TNCN cho doanh thu đến 10 tỷ, quy định hải quan mới cho hàng thương mại điện tử từ 1/3/2027.'
 lead: 'Năm 2027 có ba nhóm thay đổi lớn: ưu đãi thuế hết hạn hoặc được gia hạn, thuế tiêu thụ đặc biệt tăng theo lộ trình, và cơ chế hải quan riêng cho hàng mua bán qua thương mại điện tử.'
 ---

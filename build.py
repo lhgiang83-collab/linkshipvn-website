@@ -139,7 +139,7 @@ FAQ = [('Mã vận đơn nằm ở đâu?', 'Mã in trên biên nhận Linkship 
 faq = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in FAQ)
 ARROW = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>'
 GUIDES = [('huong-dan-gui-hang.html','Gửi hàng tại điểm Linkship','5 bước từ lúc mang hàng tới quầy đến khi cầm biên nhận.','M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8M12 13v8'),('huong-dan-nhan-hang.html','Nhận hàng tại điểm bằng mã OTP','Chọn nhận tại điểm, nhận tin báo và lấy hàng khi tiện.','M3 9l1-5h16l1 5M4 9v11h16V9M9 20v-6h6v6'),('huong-dan-tra-cuu.html','Tra cứu vận đơn','Tìm mã, đọc từng trạng thái và việc cần làm khi đơn có vấn đề.','M11 4a7 7 0 100 14 7 7 0 000-14zM20 20l-3.5-3.5'),('cap-nhat-don-gia.html','Cập nhật đơn giá','Cách tính cước và nơi đăng mọi thay đổi giá có ngày hiệu lực.','M12 2v20M17 6H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6')]
-GIMG = {'huong-dan-gui-hang.html': 'dong-goi.jpg', 'huong-dan-nhan-hang.html': 'quay.jpg', 'huong-dan-tra-cuu.html': 'thu-gom.jpg', 'cap-nhat-don-gia.html': 'xe-trung-chuyen.jpg'}
+GIMG = {'huong-dan-gui-hang.html': 'gui-hang-tai-quay.jpg', 'huong-dan-nhan-hang.html': 'nhan-hang-tai-diem.jpg', 'huong-dan-tra-cuu.html': 'tra-cuu-van-don.jpg', 'cap-nhat-don-gia.html': 'can-va-cuoc.jpg'}
 def ncard(img, cat, meta, t, h, d=''):
     m = (' · ' + meta) if meta else ''
     dd = f'<p>{d}</p>' if d else ''
@@ -293,7 +293,7 @@ article('huong-dan-gui-hang.html', 'Gửi hàng tại điểm Linkship', 'Hướ
 <h2>Lưu ý khi gửi</h2><ul class="checks">
 <li>Không gửi hàng cấm gửi theo quy định pháp luật về bưu chính và quy định của hãng vận chuyển. Nhân viên có thể từ chối nhận hàng không đúng quy định.</li>
 <li>Hàng giá trị cao, dễ vỡ hoặc chất lỏng: báo nhân viên để được đóng gói và khai giá phù hợp.</li>
-<li>Kiểm tra kỹ số điện thoại người nhận trước khi xác nhận: hãng dùng số này để giao và báo hàng tới.</li></ul>""", 'dong-goi.jpg')
+<li>Kiểm tra kỹ số điện thoại người nhận trước khi xác nhận: hãng dùng số này để giao và báo hàng tới.</li></ul>""", 'gui-hang-tai-quay.jpg')
 
 article('huong-dan-nhan-hang.html', 'Nhận hàng tại điểm bằng mã OTP', 'Hướng dẫn nhận hàng tại điểm Linkship bằng mã OTP: khi nào hàng tới, cần mang gì, thời hạn giữ hàng.',
  'Không ở nhà khi shipper tới? Chọn nhận tại điểm Linkship gần nhà và lấy hàng khi bạn tiện.',
@@ -305,7 +305,7 @@ article('huong-dan-nhan-hang.html', 'Nhận hàng tại điểm bằng mã OTP',
 <h2>Lưu ý</h2><ul class="checks">
 <li>Hàng được giữ tại điểm trong thời hạn ghi ở tin nhắn; quá hạn, hàng được trả về theo quy định của hãng vận chuyển.</li>
 <li>Không chia sẻ mã OTP cho người không được bạn nhờ nhận hộ.</li>
-<li>Muốn nhờ người khác nhận, gửi cho họ mã OTP và báo trước cho điểm qua Zalo.</li></ul>""", 'quay.jpg')
+<li>Muốn nhờ người khác nhận, gửi cho họ mã OTP và báo trước cho điểm qua Zalo.</li></ul>""", 'nhan-hang-tai-diem.jpg')
 
 article('huong-dan-tra-cuu.html', 'Tra cứu vận đơn', 'Hướng dẫn tra cứu vận đơn trên website Linkship: tìm mã ở đâu, ý nghĩa từng trạng thái, việc cần làm khi đơn có vấn đề.',
  'Một ô tra cứu cho mọi đơn gửi tại điểm Linkship, dù đơn do hãng nào vận chuyển.',
@@ -325,7 +325,7 @@ article('huong-dan-tra-cuu.html', 'Tra cứu vận đơn', 'Hướng dẫn tra c
 <tr><td>Đã hủy</td><td>Đơn đã hủy theo yêu cầu.</td></tr></tbody></table>
 <h2>Khi đơn có vấn đề</h2><ul class="checks">
 <li>Không tìm thấy mã: kiểm tra lại mã không có khoảng trắng; đơn vừa tạo cần một thời gian để hệ thống cập nhật.</li>
-<li>Đơn lâu không đổi trạng thái hoặc hàng hư hỏng: nhắn Zalo hoặc gọi tổng đài kèm mã vận đơn, Linkship làm việc với hãng giúp bạn.</li></ul>""", None)
+<li>Đơn lâu không đổi trạng thái hoặc hàng hư hỏng: nhắn Zalo hoặc gọi tổng đài kèm mã vận đơn, Linkship làm việc với hãng giúp bạn.</li></ul>""", 'tra-cuu-van-don.jpg')
 
 article('cap-nhat-don-gia.html', 'Cập nhật đơn giá', 'Cách Linkship tính cước gửi hàng và nơi công bố mọi thay đổi đơn giá kèm ngày hiệu lực.',
  'Mọi thay đổi đơn giá được đăng tại trang này kèm ngày hiệu lực, trước khi áp dụng tại các điểm.',
@@ -337,13 +337,13 @@ article('cap-nhat-don-gia.html', 'Cập nhật đơn giá', 'Cách Linkship tín
 <p>Nhân viên báo cước chính xác tại quầy trước khi bạn xác nhận gửi. Shop gửi nhiều đơn được báo giá theo sản lượng: <a href="https://zalo.me/0949632525" target="_blank" rel="noopener">nhắn Zalo để nhận báo giá</a>.</p>
 <h2>Thông báo thay đổi đơn giá</h2>
 <table class="tbl"><thead><tr><th>Ngày đăng</th><th>Nội dung</th><th>Hiệu lực từ</th></tr></thead><tbody>
-<tr><td>17/12/2026</td><td>Linkship công bố trang thông báo đơn giá. Bảng giá áp dụng khi khai trương điểm gửi sẽ được đăng tại đây.</td><td>—</td></tr></tbody></table>""", None, 'Cập nhật đơn giá')
+<tr><td>17/12/2026</td><td>Linkship công bố trang thông báo đơn giá. Bảng giá áp dụng khi khai trương điểm gửi sẽ được đăng tại đây.</td><td>—</td></tr></tbody></table>""", 'can-va-cuoc.jpg', 'Cập nhật đơn giá')
 
 for p in POSTS:
     article(p['slug'] + '.html', p['title'], p['desc'], f"Đăng ngày {dmy(p['date'])}. " + p['lead'], p['html'], p['img'], p['cat'])
 NEWS2 = [('diem-gui.jpg', 'Tin Linkship', 'Tháng 1/2027', 'Khai trương 20 điểm gửi Linkship đầu tiên tại Hà Nội', 'diem-gui.html'),
-         ('doi-xe.jpg', 'Tin Linkship', 'Quý 1/2027', 'Mở rộng lên 50 điểm gửi, nhận và trả hàng trên toàn thành phố', 'diem-gui.html'),
-         ('quay.jpg', 'Tin Linkship', 'Đang nhận đăng ký', 'Tuyển cửa hàng làm đại lý điểm gửi Linkship tại Hà Nội', 'dai-ly.html')]
+         ('shipper.jpg', 'Tin Linkship', 'Quý 1/2027', 'Mở rộng lên 50 điểm gửi, nhận và trả hàng trên toàn thành phố', 'diem-gui.html'),
+         ('cua-hang-dai-ly.jpg', 'Tin Linkship', 'Đang nhận đăng ký', 'Tuyển cửa hàng làm đại lý điểm gửi Linkship tại Hà Nội', 'dai-ly.html')]
 cat_sections = ''
 for c in CATS:
     ps = [p for p in POSTS if p['cat'] == c]
