@@ -1,5 +1,5 @@
 (function () {
-  var HOTLINE = '0949 632 525';
+  var HOTLINE = '0365 001 686';
   var EMAIL = 'linkshipvn@gmail.com';
 
   // mobile menu
@@ -64,7 +64,7 @@
         '<p>Tra cứu trực tuyến trên website sẽ mở khi các điểm Linkship đi vào hoạt động từ tháng 1/2027. ' +
         'Trong lúc chờ, nhắn Zalo hoặc gọi tổng đài, nhân viên Linkship sẽ báo hành trình đơn cho bạn.</p>' +
         '<div class="acts"><a class="btn btn-blue" href="https://zalo.me/0949632525" target="_blank" rel="noopener">Nhắn Zalo kèm mã</a>' +
-        '<a class="btn btn-line" href="tel:0949632525">Gọi ' + HOTLINE + '</a>' +
+        '<a class="btn btn-line" href="tel:0365001686">Gọi ' + HOTLINE + '</a>' +
         '<a class="btn btn-line" href="mailto:' + EMAIL + '?subject=' + encodeURIComponent('Tra cứu đơn hàng') + '&body=' + msg + '">Gửi email</a></div></div>';
     });
   });

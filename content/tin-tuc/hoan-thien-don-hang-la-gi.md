@@ -43,6 +43,6 @@ Theo một nghiên cứu của DHL, 53% doanh nghiệp coi hoàn trả hàng là
 3.  Tôi có xem được tồn kho, đơn hàng và tiền thu hộ theo thời gian thực không?
 4.  Hàng hoàn được xử lý thế nào, có ảnh kiểm hàng không?
 
-Linkship đang xây dựng dịch vụ theo đúng 4 tiêu chí này, bắt đầu từ mạng điểm gửi đa hãng tại Hà Nội. Liên hệ hotline 0949 632 525 hoặc Zalo Linkship để được tư vấn.
+Linkship đang xây dựng dịch vụ theo đúng 4 tiêu chí này, bắt đầu từ mạng điểm gửi đa hãng tại Hà Nội. Liên hệ hotline 0365 001 686 hoặc Zalo Linkship để được tư vấn.
 
 *Nguồn: [DHL – Hoàn trả hàng trong thương mại điện tử](https://www.dhl.com/vn-vi/microsites/supply-chain/fulfillment-network/knowledge-hub/e-commerce-returns.html).*

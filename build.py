@@ -65,7 +65,7 @@ def header(active):
 <a class="brand" href="index.html" aria-label="Linkship – trang chủ"><img src="assets/img/logo-icon.png" alt="" width="56" height="34"><span>LINK<b>SHIP</b></span></a>
 <nav class="nav" id="nav" aria-label="Menu chính">{links}</nav>
 <div class="hdr-cta">
-<a class="btn btn-line" href="tel:0949632525">Hotline 0949 632 525</a>
+<a class="btn btn-line" href="tel:0365001686">Hotline 0365 001 686</a>
 <a class="btn btn-orange" href="diem-gui.html">Gửi hàng ngay</a>
 <button class="menu-btn" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B5CAD" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>
@@ -81,14 +81,14 @@ FOOTER = '''<footer class="ftr">
 <div>Mã số doanh nghiệp: 0111730160 do Sở Tài chính Hà Nội cấp ngày 14/12/2026</div>
 <div>Số 1323 đường Giải Phóng, Phường Hoàng Mai, Thành phố Hà Nội</div>
 </div>
-<div class="col"><div class="ttl">Liên hệ</div><div><a href="tel:0949632525">0949 632 525</a></div><div><a href="mailto:linkshipvn@gmail.com">linkshipvn@gmail.com</a></div><div><a href="https://zalo.me/0949632525" target="_blank" rel="noopener">Zalo Linkship</a></div></div>
+<div class="col"><div class="ttl">Liên hệ</div><div><a href="tel:0365001686">0365 001 686</a></div><div><a href="mailto:linkshipvn@gmail.com">linkshipvn@gmail.com</a></div><div><a href="https://zalo.me/0949632525" target="_blank" rel="noopener">Zalo Linkship</a></div></div>
 <div class="col"><div class="ttl">Chăm sóc khách hàng</div><div><a href="tra-cuu.html">Tra cứu đơn hàng</a></div><div><a href="diem-gui.html">Tìm điểm gửi</a></div><div><a href="tin-tuc.html">Tin tức và hướng dẫn</a></div><div><a href="cap-nhat-don-gia.html">Cập nhật đơn giá</a></div><div><a href="index.html#hoi-dap">Câu hỏi thường gặp</a></div><div><a href="dai-ly.html">Đăng ký làm đại lý</a></div></div>
 </div>
 <div class="copy"><div class="wrap">© <span id="year">2026</span> Công ty Cổ phần Thương mại Dịch vụ Linkship Việt Nam</div></div>
 </footer>
 <div class="float">
 <a href="https://zalo.me/0949632525" target="_blank" rel="noopener" aria-label="Nhắn Zalo cho Linkship" style="background:#0B5CAD">Zalo</a>
-<a href="tel:0949632525" aria-label="Gọi hotline 0949 632 525" style="background:#EA6A0C">''' + PHONE_SVG + '''</a>
+<a href="tel:0365001686" aria-label="Gọi hotline 0365 001 686" style="background:#EA6A0C">''' + PHONE_SVG + '''</a>
 </div>
 <script src="assets/js/main.js"></script>
 </body>
@@ -114,7 +114,7 @@ NEEDS = [
  ('Tôi muốn gửi hàng', 'Mang hàng tới điểm gần nhất, nhân viên cân, báo cước và tạo đơn tại quầy.', 'Tìm điểm gửi', 'diem-gui.html', 'M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8M12 13v8'),
  ('Tôi đang chờ nhận hàng', 'Không ở nhà khi shipper tới? Nhận tại điểm Linkship bằng mã OTP.', 'Xem điểm nhận', 'diem-gui.html', 'M3 9l1-5h16l1 5M4 9v11h16V9M9 20v-6h6v6'),
  ('Tôi cần trả hàng', 'Gửi lại hàng đổi trả cho shop hoặc sàn thương mại điện tử ngay tại quầy.', 'Tìm điểm trả hàng', 'diem-gui.html', 'M9 14L4 9l5-5M4 9h11a5 5 0 010 10h-3'),
- ('Đơn có vấn đề', 'Hàng chậm, thất lạc hoặc hư hỏng: gọi tổng đài, Linkship xử lý cùng hãng.', 'Gọi 0949 632 525', 'tel:0949632525', 'M12 9v4M12 17h.01M10.3 3.9L1.8 18a2 2 0 001.7 3h17a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z'),
+ ('Đơn có vấn đề', 'Hàng chậm, thất lạc hoặc hư hỏng: gọi tổng đài, Linkship xử lý cùng hãng.', 'Gọi 0365 001 686', 'tel:0365001686', 'M12 9v4M12 17h.01M10.3 3.9L1.8 18a2 2 0 001.7 3h17a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z'),
 ]
 ICOL = [('#0B5CAD', '#FFFFFF', 'rgba(11,92,173,.30)'), ('#EA6A0C', '#FFFFFF', 'rgba(234,106,12,.30)'), ('#FFC20E', '#1F2937', 'rgba(255,194,14,.40)'), ('#0B2E55', '#FFC20E', 'rgba(11,46,85,.30)')]
 needs = ''.join(f'<a class="card" href="{h}"><div class="bd"><span class="ico" style="background:{ICOL[k][0]};box-shadow:0 10px 24px {ICOL[k][2]}"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="{ICOL[k][1]}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{ic}"/></svg></span><h3>{t}</h3><p>{d}</p><span class="more">{c} →</span></div></a>' for k, (t, d, c, h, ic) in enumerate(NEEDS))
@@ -132,7 +132,7 @@ NEWS = [('diem-gui.jpg', 'Tháng 1/2027', 'Khai trương 20 điểm gửi Linksh
         ('quay.jpg', 'Đang nhận đăng ký', 'Tuyển cửa hàng làm đại lý điểm gửi Linkship tại Hà Nội', 'dai-ly.html')]
 news = ''.join(f'<a class="card" href="{h}"><img class="short" src="assets/img/{i}" alt="" width="1200" height="900"><div class="bd"><span style="font-size:13px;color:#B45309;font-weight:700">{d}</span><h3>{t}</h3></div></a>' for i, d, t, h in NEWS)
 FAQ = [('Mã vận đơn nằm ở đâu?', 'Mã in trên biên nhận Linkship đưa khi bạn gửi hàng, hoặc trong tin nhắn Zalo/SMS gửi tới số điện thoại của bạn. Người nhận có thể hỏi người gửi hoặc xem trong đơn trên sàn.'),
-       ('Vì sao tra cứu không ra kết quả?', 'Đơn vừa tạo cần một thời gian để hệ thống của hãng cập nhật. Kiểm tra lại mã không có khoảng trắng; nếu vẫn không thấy, gọi 0949 632 525 hoặc nhắn Zalo kèm mã.'),
+       ('Vì sao tra cứu không ra kết quả?', 'Đơn vừa tạo cần một thời gian để hệ thống của hãng cập nhật. Kiểm tra lại mã không có khoảng trắng; nếu vẫn không thấy, gọi 0365 001 686 hoặc nhắn Zalo kèm mã.'),
        ('Nhận hàng tại điểm cần mang gì?', 'Mang mã nhận hàng (OTP) gửi qua tin nhắn và giấy tờ tùy thân nếu đơn có giá trị cao. Thời hạn giữ hàng tại điểm được ghi trong tin nhắn báo hàng tới.'),
        ('Điểm Linkship mở cửa giờ nào?', 'Giờ mở cửa của từng điểm hiển thị ở trang Điểm gửi. Các điểm mở cả thứ Bảy và Chủ nhật.'),
        ('Hàng hư hỏng, thất lạc thì xử lý thế nào?', 'Báo cho Linkship càng sớm càng tốt kể từ khi nhận hàng, kèm ảnh kiện hàng và mã vận đơn. Mức bồi thường theo chính sách của hãng vận chuyển và chính sách của Linkship.')]
@@ -192,7 +192,7 @@ index = f'''<section class="banner" aria-label="Khu vực quảng cáo"><div cla
 
 <section class="sec"><div class="wrap"><div class="zalo">
 <div style="flex:1 1 460px;min-width:0"><h2>Hỏi Linkship qua Zalo</h2><p>Nhắn Zalo để hỏi hành trình đơn, giờ mở cửa của điểm gần bạn hoặc đặt lịch thu gom cho shop.</p></div>
-<a class="btn btn-blue" href="https://zalo.me/0949632525" target="_blank" rel="noopener">Nhắn Zalo 0949 632 525</a>
+<a class="btn btn-blue" href="https://zalo.me/0949632525" target="_blank" rel="noopener">Nhắn Zalo Linkship</a>
 </div></div></section>
 
 <section class="sec" id="tin-tuc"><div class="wrap"><div style="display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap"><h2 class="sec-title">Tin tức</h2><a href="tin-tuc.html" style="font-weight:700">Xem tất cả tin →</a></div><div class="grid">{home_news}</div></div></section>
@@ -214,7 +214,7 @@ tracuu = f'''<section class="hero"><div class="wrap">
 </div></section>
 <section class="sec"><div class="wrap two">
 <div><h2 class="sec-title">Tìm mã vận đơn ở đâu</h2><ul class="checks"><li>Trên biên nhận Linkship đưa khi bạn gửi hàng</li><li>Trong tin nhắn Zalo hoặc SMS báo đơn</li><li>Trong chi tiết đơn trên sàn thương mại điện tử</li></ul></div>
-<div><h2 class="sec-title">Cần hỗ trợ ngay?</h2><p style="color:#475569">Gọi tổng đài hoặc nhắn Zalo kèm mã vận đơn, nhân viên Linkship sẽ kiểm tra cùng hãng vận chuyển.</p><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-orange" href="tel:0949632525">Gọi 0949 632 525</a><a class="btn btn-line" href="https://zalo.me/0949632525" target="_blank" rel="noopener">Nhắn Zalo</a></div></div>
+<div><h2 class="sec-title">Cần hỗ trợ ngay?</h2><p style="color:#475569">Gọi tổng đài hoặc nhắn Zalo kèm mã vận đơn, nhân viên Linkship sẽ kiểm tra cùng hãng vận chuyển.</p><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-orange" href="tel:0365001686">Gọi 0365 001 686</a><a class="btn btn-line" href="https://zalo.me/0949632525" target="_blank" rel="noopener">Nhắn Zalo</a></div></div>
 </div></section>'''
 page('tra-cuu.html', 'Tra cứu vận đơn | Linkship', 'Tra cứu hành trình đơn hàng gửi tại điểm Linkship, tối đa 10 mã vận đơn một lần.', 'tra-cuu.html', tracuu)
 
@@ -223,7 +223,7 @@ MAP = 'https://www.google.com/maps?q=1323+%C4%90%C6%B0%E1%BB%9Dng+Gi%E1%BA%A3i+P
 diemgui = f'''<section class="page-hero"><div class="wrap">
 <div class="txt"><p class="eyebrow">Điểm gửi Linkship</p><h1>Tìm điểm Linkship <span>gần bạn</span></h1>
 <p>20 điểm đầu tiên khai trương trong tháng 1/2027, đủ 50 điểm tại Hà Nội trong Quý 1/2027. Danh sách địa chỉ và giờ mở cửa từng điểm sẽ được đăng tại trang này ngay khi điểm hoạt động.</p>
-<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px"><a class="btn btn-orange" href="https://zalo.me/0949632525" target="_blank" rel="noopener">Nhắn Zalo hỏi điểm gần nhất</a><a class="btn btn-line" href="tel:0949632525">Gọi 0949 632 525</a></div></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px"><a class="btn btn-orange" href="https://zalo.me/0949632525" target="_blank" rel="noopener">Nhắn Zalo hỏi điểm gần nhất</a><a class="btn btn-line" href="tel:0365001686">Gọi 0365 001 686</a></div></div>
 <img src="assets/img/diem-gui.jpg" alt="Điểm gửi Linkship" width="1200" height="900">
 </div></section>
 <section class="sec"><div class="wrap">
@@ -260,7 +260,7 @@ daily = '''<section class="page-hero"><div class="wrap">
 <div><h2 class="sec-title">Quy trình mở điểm</h2><ol class="steps"><li>Đăng ký và nhận cuộc gọi tư vấn</li><li>Linkship khảo sát mặt bằng</li><li>Ký hợp đồng đại lý ủy quyền</li><li>Lắp biển, đào tạo, nghiệm thu</li><li>Khai trương và nhận đơn</li></ol></div>
 </div></section>
 <section class="sec" id="dang-ky"><div class="wrap"><div class="formbox">
-<div class="intro"><h2>Đăng ký làm đại lý</h2><p>Để lại thông tin, đội phát triển mạng lưới của Linkship sẽ gọi lại cho bạn. Hoặc gọi trực tiếp 0949 632 525.</p><div id="reg-out" aria-live="polite"></div></div>
+<div class="intro"><h2>Đăng ký làm đại lý</h2><p>Để lại thông tin, đội phát triển mạng lưới của Linkship sẽ gọi lại cho bạn. Hoặc gọi trực tiếp 0365 001 686.</p><div id="reg-out" aria-live="polite"></div></div>
 <form id="reg" novalidate>
 <label>Họ và tên<input name="name" type="text" autocomplete="name" required></label>
 <label>Số điện thoại<input name="phone" type="tel" autocomplete="tel" required></label>
@@ -279,7 +279,7 @@ def article(path, title, desc, lead, body, img=None, cat='Hướng dẫn'):
 <p class="eyebrow"><a href="tin-tuc.html" style="color:#B45309;text-decoration:none">Tin tức</a> · {cat}</p>
 <h1 style="font-size:40px">{title}</h1><p style="max-width:760px">{lead}</p></div></section>
 <article class="wrap article">{pic}{body}
-<div class="help-box"><b>Cần hỗ trợ thêm?</b> Gọi <a href="tel:0949632525">0949 632 525</a> hoặc <a href="https://zalo.me/0949632525" target="_blank" rel="noopener">nhắn Zalo Linkship</a>.</div>
+<div class="help-box"><b>Cần hỗ trợ thêm?</b> Gọi <a href="tel:0365001686">0365 001 686</a> hoặc <a href="https://zalo.me/0949632525" target="_blank" rel="noopener">nhắn Zalo Linkship</a>.</div>
 <p><a href="tin-tuc.html">← Tất cả tin tức</a></p></article>"""
     page(path, title + ' | Linkship', desc, 'tin-tuc.html', html)
 

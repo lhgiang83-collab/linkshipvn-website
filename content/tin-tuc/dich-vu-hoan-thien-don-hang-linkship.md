@@ -42,4 +42,4 @@ Từ năm 2028, Linkship mở rộng sang kho tại hub Hà Nội và TP.HCM (nh
 
 Shop đăng ký trong tháng khai trương được miễn phí đóng gói hộ trong tháng đầu. Shop cũng được ưu tiên dùng thử các dịch vụ mới ngay khi ra mắt.
 
-**Liên hệ:** hotline 0949 632 525 · Zalo Linkship · email linkshipvn@gmail.com · website linkshipvn.com.vn. Xem điểm gửi gần bạn tại trang Điểm gửi.
+**Liên hệ:** hotline 0365 001 686 · Zalo Linkship · email linkshipvn@gmail.com · website linkshipvn.com.vn. Xem điểm gửi gần bạn tại trang Điểm gửi.

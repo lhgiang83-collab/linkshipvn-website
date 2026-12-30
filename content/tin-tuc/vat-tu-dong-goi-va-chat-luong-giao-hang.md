@@ -44,4 +44,4 @@ Linkship cung cấp vật tư đóng gói ngay tại các điểm gửi: thùng 
 - **Từ Quý 3/2027:** đặt vật tư theo thùng, giao kèm chuyến xe gom hàng tận shop tại Hà Nội.
 - **Tư vấn miễn phí:** chọn cỡ thùng phù hợp để giảm cước khối lượng quy đổi.
 
-Liên hệ hotline 0949 632 525 hoặc Zalo Linkship để được tư vấn vật tư phù hợp với mặt hàng của bạn.
+Liên hệ hotline 0365 001 686 hoặc Zalo Linkship để được tư vấn vật tư phù hợp với mặt hàng của bạn.
